@@ -1,0 +1,9 @@
+[build]
+  command = "([ -e node_modules/.bin/vite ] || npm install --no-audit --no-fund) && npm run build"
+  publish = "dist"
+
+# Single-page app: let React Router handle client-side routes
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
